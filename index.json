@@ -1,0 +1,43 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "HM",
+  "name": "HM"
+ },
+ "at": "2026-12-09T21:19:57Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 91,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 91,
+   "bytes": 6666,
+   "south": -53.1918,
+   "north": -52.903
+  }
+ ],
+ "bytes": 6666,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
+  "count": 24,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 24,
+    "bytes": 1942,
+    "south": -53.1922,
+    "north": -52.989
+   }
+  ],
+  "bytes": 1942
+ },
+ "repository": "civic-perks-osm-hm",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 0
+}
