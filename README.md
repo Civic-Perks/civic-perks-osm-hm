@@ -1,6 +1,6 @@
-# HM — OpenStreetMap places and cities
+# Heard Island and McDonald Islands — OpenStreetMap places and cities
 
-The named places and the cities of **HM** (HM), cut so
+The named places and the cities of **Heard Island and McDonald Islands** (HM), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
